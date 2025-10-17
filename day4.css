@@ -1,0 +1,34 @@
+*{
+    padding: 0; 
+    margin: 0;
+}
+
+
+/* Shortcut -p:0 */
+.boxes{
+    width: 30px;
+    height: 30px;
+
+    background-color: red;
+    padding: 20px; /* alters size of the element equally on all sides. */
+    margin: 20px; /*separates elements*/
+    border: 5px solid darkslateblue;
+    
+}
+
+.box{
+    background-color: blue;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;    
+}
+
+.image{
+    width: 100vw;
+    height: 100vh;
+    background-image: url("https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse2.mm.bing.net%2Fth%2Fid%2FOIP.oucoOzLDoCXPMqVSZYv6ZwHaEK%3Fcb%3D12%26pid%3DApi&f=1&ipt=d91b47d7a86e278b50cfcfcceeb099403be71634c0a8486f37bfb24b71d4d203&ipo=images");
+    background-repeat: no-repeat;     
+    /* background-position: center; */
+    background-size:cover;
+}
